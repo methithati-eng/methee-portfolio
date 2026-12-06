@@ -17,6 +17,7 @@ body {
   font-family: Arial, sans-serif;
   background: #F5F3EC;
   color: #252E14;
+  overflow-x: hidden;
 }
 
 header {
@@ -114,6 +115,7 @@ p {
   border: 1px solid #DDE2C6;
   border-radius: 24px;
   padding: 40px;
+  overflow: hidden;
 }
 
 .hero-content {
@@ -355,7 +357,7 @@ footer {
   }
 
   .nav {
-    gap: 8px;
+    gap: 6px;
     overflow-x: auto;
     width: 100%;
     justify-content: center;
@@ -365,10 +367,11 @@ footer {
   .nav a {
     font-size: 12px;
     padding: 4px 10px;
+    white-space: nowrap;
   }
 
   .main {
-    padding: 140px 15px 40px;
+    padding: 130px 15px 40px;
   }
 
   .hero {
@@ -376,37 +379,38 @@ footer {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    padding: 24px 18px;
-    gap: 16px;
+    padding: 20px 16px;
+    gap: 12px;
   }
 
   .hero .tag {
-    font-size: 10px;
-    letter-spacing: 2px;
-    margin-bottom: 10px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
   }
 
   .hero h1 {
-    font-size: 32px;
-    margin-bottom: 12px;
+    font-size: 28px;
+    margin-bottom: 10px;
   }
 
   .hero p {
-    font-size: 13px;
-    line-height: 1.5;
+    font-size: 12px;
+    line-height: 1.45;
   }
 
   .hero .button {
-    margin-top: 16px;
-    padding: 10px 18px;
+    margin-top: 14px;
+    padding: 9px 15px;
     font-size: 12px;
   }
 
   .hero-image-wrap {
-    flex: 0 0 135px;
-    max-width: 135px;
+    flex: 0 0 115px;
+    max-width: 115px;
+    width: 115px;
     aspect-ratio: 3 / 4;
-    border-radius: 18px;
+    border-radius: 16px;
   }
 
   .info-grid,
@@ -436,6 +440,12 @@ footer {
   <div class="hero-content">
     <div class="tag">WELCOME TO MY PORTFOLIO</div>
     <h1>MATEE<br>TAJAI.</h1>
+    <p>
+      Film Student & Video Editor.<br>
+      Creating stories through moving images,
+      editing and visual storytelling.
+    </p>
+    <a href="#works" class="button">Explore My Works ↗</a>
   </div>
 
   <div class="hero-image-wrap">
@@ -478,7 +488,6 @@ footer {
   <p>ผลงานวิดีโอและโปรเจกต์ที่ผมเคยสร้างสรรค์</p>
   <br>
 
-  <!-- หมวด Music Video & Cover MV -->
   <div class="work-card">
     <h3>Music Video & Cover MV Portfolio</h3>
     <p>ผลงานมิวสิกวิดีโอและคัฟเวอร์เพลง</p>
@@ -640,22 +649,20 @@ footer {
   <h2>My Skills.</h2>
   <div class="skill-grid">
     
-    <!-- Adobe Premiere Pro -->
     <div class="skill-card">
       <div class="skill-img-wrap">
-        <img src="Premiere.jpg" alt="Adobe Premiere Pro">
+        <img src="premiere.jpg" alt="Adobe Premiere Pro">
       </div>
       <h3>Adobe Premiere Pro</h3>
     </div>
 
-    <!-- DaVinci Resolve -->
     <div class="skill-card">
       <div class="skill-img-wrap">
         <img src="davinci-work.jpg" alt="DaVinci Resolve">
       </div>
       <h3>DaVinci Resolve</h3>
     </div>
-
+    
   </div>
 </section>
 
